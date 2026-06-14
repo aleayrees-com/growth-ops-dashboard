@@ -1,0 +1,15 @@
+{
+  "name": "growth-ops-dashboard",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Sanitized Growth Ops KPI engine for ads, CRM and sales dashboards.",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "vitest": "^4.1.8"
+  }
+}
